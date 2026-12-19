@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help and Support · Legacy Advanced Find for Dataverse</title>
+<meta name="description" content="Set up, sign in to and troubleshoot the Legacy Advanced Find for Dataverse browser extension.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="images/icon.png" alt="">Legacy Advanced Find for Dataverse</a>
+    <nav class="nav" aria-label="Site"><a href="index.html">Overview</a><a href="support.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1 class="page">Help and Support</h1>
+  <p class="meta">For version 1.0.0 · Questions or problems: <a href="mailto:sudheerreddy66@gmail.com">sudheerreddy66@gmail.com</a></p>
+
+  <p>On this page: <a href="#get-started">Get started</a> · <a href="#sign-in">Sign-in options</a> · <a href="#using">Using Advanced Find</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="#limits">Limitations</a> · <a href="#admins">For IT administrators</a></p>
+
+  <h2 id="get-started">Get started</h2>
+  <ol>
+    <li>Install the extension from the Chrome Web Store (it also works in Microsoft Edge).</li>
+    <li>Click its icon in the toolbar. If you don't see it, open the puzzle-piece menu and pin <strong>Legacy Advanced Find for Dataverse</strong>.</li>
+    <li>Enter your environment URL, such as <code>yourorg.crm.dynamics.com</code>, and choose <strong>Sign in with Microsoft</strong>. You can paste the full address from your Dynamics 365 tab; the extension keeps only the part it needs.</li>
+    <li>When your browser asks, allow access to that environment.</li>
+    <li>If you aren't signed in to Dynamics 365 yet, a Microsoft sign-in window opens. Sign in there. The window closes on its own and Advanced Find opens.</li>
+  </ol>
+
+  <h2 id="sign-in">Signing in</h2>
+  <p>Enter your environment URL and choose <strong>Sign in with Microsoft</strong>. The extension uses the Dynamics 365 sign-in you already have in this browser. If you aren't signed in, a Microsoft sign-in window opens; once you finish, it closes and you're taken straight to Advanced Find. Next time you open the extension, it reconnects on its own while your sign-in is still valid.</p>
+  <p>If your browser blocks third-party cookies, the extension can't use your sign-in and tells you so. Allow third-party cookies for <code>[*.]dynamics.com</code> in your browser's cookie settings (in Chrome: Settings › Privacy and security › Third-party cookies › Allowed to use third-party cookies), then sign in again.</p>
+
+  <h3>Signing out</h3>
+  <p>Choose <strong>Disconnect</strong> at the top right, or <strong>File › Disconnect</strong>. You return to the sign-in screen with your environment filled in. This ends the extension's session; it doesn't sign you out of Microsoft.</p>
+
+  <h2 id="using">Using Advanced Find</h2>
+  <dl>
+    <dt>Build a query</dt>
+    <dd>Choose a table in <strong>Look for</strong>, then choose <strong>Select</strong> and pick a field or a related table; type to search the list. Choose × at the end of a row to delete it, or open the arrow beside it for Select Row. Select two or more rows, then choose <strong>Group AND</strong> or <strong>Group OR</strong>.</dd>
+    <dt>Start from a view</dt>
+    <dd><strong>Use Saved View</strong> lists the table's system views and your saved views. Saved views open with the criteria collapsed; choose <strong>Details</strong> to edit them.</dd>
+    <dt>See results</dt>
+    <dd>Choose <strong>Results</strong>. Click a column header to sort, drag a header's edge to resize it, and use the letters below the grid to jump. Choose <strong>Back to query</strong> to return to your criteria. <kbd>Ctrl</kbd>+<kbd>Enter</kbd> (<kbd>⌘</kbd>+<kbd>Enter</kbd> on a Mac) runs the query from the criteria screen.</dd>
+    <dt>Edit values in the results</dt>
+    <dd>Tick <strong>Edit in Grid</strong> on the ribbon. Cells you can change become editable: text, numbers, dates, choices, yes/no and lookups. Changed cells are marked; press <kbd>Esc</kbd> in a cell to undo it, and <kbd>Enter</kbd> to move down. Choose <strong>Save Changes</strong> (or <kbd>Ctrl</kbd>+<kbd>S</kbd>) to update the records, or <strong>Discard Changes</strong>. Columns from related tables, status, owner and the record ID stay read-only; use Activate, Deactivate and Assign for those. If you leave the results with unsaved changes, you're asked first.</dd>
+    <dt>Columns and sorting</dt>
+    <dd><strong>Edit Columns</strong> adds columns (including from related tables), sets the sort order and changes widths.</dd>
+    <dt>Save and share</dt>
+    <dd><strong>Save As</strong> creates a personal view in Dataverse. In <strong>Saved Views</strong> you can share, assign, activate, deactivate, delete and set a default view.</dd>
+    <dt>Work with records</dt>
+    <dd>Select records in the results to edit, activate, deactivate, delete, assign, share or run an on-demand workflow, or to copy or email links. <strong>Export to Excel</strong> downloads the results.</dd>
+  </dl>
+
+  <h2 id="troubleshooting">Troubleshooting</h2>
+  <table>
+    <thead><tr><th scope="col">Message or problem</th><th scope="col">What to do</th></tr></thead>
+    <tbody>
+      <tr><td>That isn't a Dynamics 365 environment URL.</td><td>Use the address you open Dynamics 365 with, for example <code>contoso.crm.dynamics.com</code>. Only commercial <code>crm*.dynamics.com</code> environments are supported.</td></tr>
+      <tr><td>To sign in, allow access to your environment when Chrome asks.</td><td>Choose <strong>Sign in with Microsoft</strong> again and choose <strong>Allow</strong> when the browser asks for access to your environment.</td></tr>
+      <tr><td>You're signed in to Dynamics 365, but this browser won't share that sign-in with the extension.</td><td>Your browser blocks third-party cookies. Allow them for <code>[*.]dynamics.com</code> as described under <a href="#sign-in">Signing in</a>, then try again.</td></tr>
+      <tr><td>The Microsoft sign-in window was closed before sign-in finished, or Sign-in timed out.</td><td>Choose <strong>Sign in with Microsoft</strong> again and finish signing in within three minutes.</td></tr>
+      <tr><td>Your Dynamics 365 sign-in has ended.</td><td>Choose <strong>Disconnect</strong> at the top right and sign in again.</td></tr>
+      <tr><td>Chrome or Edge needs to reload the extension permissions.</td><td>Choose <strong>Reload extension</strong>, then open it again from the toolbar.</td></tr>
+      <tr><td>An error that names a missing privilege, such as prvWrite or prvDelete</td><td>Your Dataverse security role doesn't allow that action. Ask your administrator.</td></tr>
+      <tr><td>Enter a number for…, or Enter a whole number for…</td><td>Number fields take digits only, without commas or currency symbols.</td></tr>
+      <tr><td>A related table shows a technical name in brackets</td><td>Friendly names load in the background; open the list again after a moment.</td></tr>
+      <tr><td>Activate or Deactivate fails on some tables</td><td>Some tables, such as cases and opportunities, need their own close actions in Dynamics 365.</td></tr>
+    </tbody>
+  </table>
+  <p>Still stuck? Email <a href="mailto:sudheerreddy66@gmail.com">sudheerreddy66@gmail.com</a> with the message you see, your browser and version. Please don't send passwords, tokens or record data.</p>
+
+  <h2 id="limits">Limitations</h2>
+  <ul>
+    <li>Commercial Dynamics 365 environments only (<code>*.crm*.dynamics.com</code>). Government and sovereign clouds aren't supported.</li>
+    <li>Follow, Unfollow, Start Dialog, Run Report, Book and Show As from the classic ribbon aren't included: Microsoft has retired activity feeds and dialogs, and reports and charts aren't supported.</li>
+    <li>Export to Excel creates static worksheets, up to 10,000 records.</li>
+    <li>The default view you set is remembered in this browser, not in Dataverse.</li>
+    <li>Very large queries can exceed the web address length Dataverse accepts.</li>
+  </ul>
+
+  <h2 id="admins">For IT administrators</h2>
+  <table>
+    <tbody>
+      <tr><th scope="row">Permissions</th><td>Only optional host access to <code>https://*.dynamics.com/*</code>, requested for one environment at sign-in.</td></tr>
+      <tr><th scope="row">Network</th><td>Only <code>*.dynamics.com</code>, over HTTPS. Enforced by the extension's Content Security Policy.</td></tr>
+      <tr><th scope="row">Data handling</th><td>No publisher servers, analytics or tracking. Local storage holds environment URLs, the last table and default view choices. See the <a href="privacy.html">privacy policy</a>.</td></tr>
+      <tr><th scope="row">Authorization</th><td>Every read and write runs as the signed-in user, with their Dataverse security roles. The extension adds no privileges.</td></tr>
+      <tr><th scope="row">Code</th><td>Manifest V3. All code ships in the package; no remote code and no third-party libraries.</td></tr>
+      <tr><th scope="row">Deployment</th><td>Allow or force-install it with Chrome's <code>ExtensionInstallAllowlist</code> or <code>ExtensionInstallForcelist</code> policies (or the Edge equivalents), using the extension ID shown on its store page.</td></tr>
+    </tbody>
+  </table>
+</main>
+
+<footer>
+  <div class="bar">
+    <span>© 2026 Sudheer Reddy. An independent tool, not affiliated with or endorsed by Microsoft.</span>
+    <nav class="nav" aria-label="Footer"><a href="support.html">Help</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:sudheerreddy66@gmail.com">Contact</a></nav>
+  </div>
+</footer>
+</body>
+</html>

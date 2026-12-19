@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Legacy Advanced Find for Dataverse",
+  "short_name": "Advanced Find",
+  "version": "1.0.0",
+  "description": "The classic Dynamics 365 Advanced Find for Dataverse: build, run, save and share queries with Microsoft sign-in.",
+  "minimum_chrome_version": "110",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "optional_host_permissions": [
+    "https://*.dynamics.com/*"
+  ],
+  "background": {
+    "service_worker": "launch.js"
+  },
+  "action": {
+    "default_title": "Open Legacy Advanced Find for Dataverse",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; base-uri 'none'; connect-src https://*.dynamics.com"
+  }
+}
